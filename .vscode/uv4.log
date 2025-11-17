@@ -1,0 +1,10 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\software\KEILMDK\ARM\AC5\Bin'
+Build target 'Target_1'
+compiling Key.c...
+Hardware\Key.c(32): warning:  #1-D: last line of file ends without a newline
+  }
+Hardware\Key.c: 1 warning, 0 errors
+linking...
+Program Size: Code=1400 RO-data=268 RW-data=4 ZI-data=1636  
+".\Objects\GPIO.axf" - 0 Error(s), 1 Warning(s).
+Build Time Elapsed:  00:00:01
